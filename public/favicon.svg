@@ -1,0 +1,11 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="32" height="32" rx="8" fill="#060d1a"/>
+  <rect width="32" height="32" rx="8" fill="url(#bg_grad)" opacity="0.6"/>
+  <path d="M9 8L9 24L13.2 24L13.2 14.8L18.8 24L23 24L23 8L18.8 8L18.8 17.2L13.2 8L9 8Z" fill="#00d4b8"/>
+  <defs>
+    <linearGradient id="bg_grad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0a1220"/>
+      <stop offset="1" stop-color="#060d1a"/>
+    </linearGradient>
+  </defs>
+</svg>
